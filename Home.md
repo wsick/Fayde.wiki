@@ -4,3 +4,6 @@ Welcome to the Fayde wiki!
 * [Create a view model](createviewmodel)
 * [Handling user interaction through the view model](handleuserinteraction)
 * [Create a dependency property](createdp)
+
+### Breaking Changes
+* [Breaking Changes (0.9.8)](breaking0.9.8)
