@@ -6,4 +6,4 @@ Welcome to the Fayde wiki!
 * [Create a dependency property](createdp)
 
 ### Breaking Changes
-* [Breaking Changes (0.9.8)](breaking0.9.8)
+* [Breaking Changes (0.9.8)](Breaking-Changes---0.9.8)
