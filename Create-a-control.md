@@ -142,7 +142,7 @@ When creating a control with visual states, it is recommended that metadata is a
 export class TreeViewItem extends HeaderedItemsControl {
     //...
 }
-TemplateVisualStates(TreeViewItem,
+Fayde.Controls.TemplateVisualStates(TreeViewItem,
     { GroupName: "CommonStates", Name: "Normal" },
     { GroupName: "CommonStates", Name: "MouseOver" },
     { GroupName: "CommonStates", Name: "Pressed" },
@@ -157,5 +157,6 @@ TemplateVisualStates(TreeViewItem,
     { GroupName: "SelectionStates", Name: "Selected" },
     { GroupName: "SelectionStates", Name: "SelectedInactive" });
 ```
+To query this data, a developer could open the browser console and type `Fayde.Controls.TemplateVisualStates.Get(Fayde.Controls.TreeViewItem)`
 
 ## Template Parts
