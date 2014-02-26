@@ -2,7 +2,7 @@ This guide should help developers understand the role and inner workings of cont
 
 Control Responsibilities
 * Templating
-** Template
++ Template
 ** Background
 ** Foreground
 ** BorderBrush
