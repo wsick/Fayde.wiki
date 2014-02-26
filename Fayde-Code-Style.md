@@ -2,12 +2,12 @@ The following document is a list of conventions that will help improve the quali
 
 ## Equality comparison
 Javascript has 2 different sets of equality operators double-equals(==,!=) and triple-equals(===,!==).  It is recommended that you use triple-equals unless there is a very intentional reason.  Using double-equals can introduce unintended behavior.  While the following example may not hurt the code itself, it could have rippling unintended effects.
-### Bad
+#### Bad
 ```
 "1" == 1 //true
 1 == 1 //true
 ```
-### Good
+#### Good
 ```
 "1" === 1 //false
 1 === 1 //true
@@ -17,7 +17,7 @@ Javascript has 2 different sets of equality operators double-equals(==,!=) and t
 When declaring classes, interfaces, functions, and enums; always put the opening '{' on the same line as the function call.  This is a general javascript style that Visual Studio enforces when it autoformats code.
 Typescript: Always tag input parameters and function output with a type.
 
-### Bad
+#### Bad
 ```
 class Test
 {
@@ -27,7 +27,7 @@ class Test
     }
 }
 ```
-### Good
+#### Good
 ```
 class Test {
     DoSomething(a: number, b: string): string {
@@ -39,7 +39,7 @@ class Test {
 ## Use "static" sparingly
 Typescript gives you the ability to declare static methods in a similar manner to C#.  There are times when using this methodology is valuable; however, using static for utility is discouraged.  It may feel comfortable coming from C#, but using these will pollute your code and expose functionality to the consuming developer that may not be intended.  The following example illustrates a comparison utility since javascript numbers don't have perfect precision.  Note that in the "Bad" example the variables that mimic constants in C# are mutable during runtime.
 
-### Bad
+#### Bad
 ```
 module Foo {
     class DoubleUtil {
@@ -64,7 +64,7 @@ module Foo {
     }
 }
 ```
-### Good #1
+#### Good #1
 ```
 module Foo {
     class Bar {
@@ -88,7 +88,7 @@ module Foo {
     }
 }
 ```
-### Good #2
+#### Good #2
 ```
 module Utils {
     var epsilon = 1.192093E-07;
