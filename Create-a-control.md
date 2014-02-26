@@ -26,7 +26,7 @@ Why would a developer build a control?  In other frameworks, the concept of cont
  * TabNavigation
 
 ## Getting started
-A control is usually composed of 2 pieces: view and code.  Even if the control is a composition of other elements, the view still contains a template.  For this guide, I will assume that a [controls library](Create a controls library) has been created.  The view resides in the theme file as an implicit style and the code resides in a Typescript file labelled with the controls' namesake.
+A control is usually composed of 2 pieces: view and code.  Even if the control is a composition of other elements, the view still contains a template.  For this guide, I will assume that a [controls library](Create a controls library) has been created.  The view resides in the theme file as an implicit style and the code resides in a Typescript file labelled with the controls' namesake.  Note the "DefaultStyleKey" definition in the constructor is critical to hooking up the implicit style.
 
 Library: ControlsLibrary, Control: Widget
 #### Default.theme.xml
@@ -52,6 +52,10 @@ Library: ControlsLibrary, Control: Widget
 module ControlsLibrary {
     import Control = Fayde.Controls.Control;
     export class Widget extends Control {
+        constructor() {
+            super();
+            this.DefaultStyleKey = (<any>this).constructor;
+        }
         //code...
     }
 }
@@ -137,7 +141,7 @@ GoToStates(gotoFunc: (state: string) => boolean) {
 }
 ```
 
-When creating a control with visual states, it is recommended that metadata is added so other developers can query the defined contract (and for future support for a designer).  Here is the definition for TreeViewItem.
+When creating a control with visual states, it is recommended that metadata is added so other developers can query the defined contract (and for future support for a designer).  Here is the definition for TreeViewItem with noise redacted.
 ```
 export class TreeViewItem extends HeaderedItemsControl {
     //...
@@ -160,3 +164,20 @@ Fayde.Controls.TemplateVisualStates(TreeViewItem,
 To query this data, a developer could open the browser console and type `Fayde.Controls.TemplateVisualStates.Get(Fayde.Controls.TreeViewItem)`
 
 ## Template Parts
+In many scenarios, you need to acquire a visual element declared in your view to mutate in your code.  These template parts are discovered in `OnApplyTemplate` and metadata should be defined very similar to TemplateVisualStates.  Here is the definition for TreeViewItem with noise redacted.
+```
+export class TreeViewItem extends HeaderedItemsControl {
+    private _Header: FrameworkElement = null;
+    private _ExpanderButton: Primitives.ToggleButton = null;
+
+    OnApplyTemplate() {
+        super.OnApplyTemplate();
+        this._ExpanderButton = <Primitives.ToggleButton>this.GetTemplateChild("ExpanderButton", Primitives.ToggleButton);
+        this._HeaderElement = <FrameworkElement>this.GetTemplateChild("Header", FrameworkElement);
+        this.UpdateVisualState();
+    }
+}
+TemplateParts(TreeViewItem,
+    { Name: "Header", Type: FrameworkElement },
+    { Name: "ExpanderButton", Type: Primitives.ToggleButton });
+```
