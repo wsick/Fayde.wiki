@@ -6,7 +6,7 @@ Welcome to the Fayde wiki!
 * [Create a dependency property](createdp)
 
 ### Quality
-* [Embrace javascript](Embrace Javascript)
+* [Fayde Code Style](Fayde-Code-Style)
 
 ### Breaking Changes
 * [Breaking Changes (0.9.8)](Breaking-Changes---0.9.8)
