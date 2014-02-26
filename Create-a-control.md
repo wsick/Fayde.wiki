@@ -12,7 +12,6 @@ Control Responsibilities
  * FontStretch
  * FontStyle
  * FontWeight
-* Content Alignment
  * Horizontal Alignment
  * Vertical Alignment
  * Padding
