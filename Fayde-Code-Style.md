@@ -3,6 +3,7 @@ The following document is a list of conventions that will help improve the quali
 * [Equality comparison](#wiki-equality-comparison)
 * [Code style](#wiki-code-style)
 * [Use "static" sparingly](#wiki-use-static-sparingly)
+* [Always define members](#wiki-always-define-members)
 * [Interface-based design](#wiki-interface-based-design)
 
 ## Equality comparison
@@ -117,6 +118,28 @@ module Foo {
                  //...
              }
          }
+    }
+}
+```
+
+## Always define members
+Javascript is a dynamic language.  With it comes the power to be awesome and dangerous.  One of the tricks browsers use to optimize performance is through the use of hidden classes.  These are merely native projections of your object model.  These projections are immutable.  If the shape of your object model changes, the browser has to create another hidden class.  You can avoid this as much as possible by defining class members when declaring.  When Typescript compiles, these definitions go into the constructor.  Defining the value in the constructor is just as acceptable.
+#### Bad
+```
+class Test {
+    A: number;
+    B: string;
+    C: string;
+}
+```
+#### Good
+```
+class Test {
+    A: number = 0;
+    B: string = null;
+    C: string;
+    constructor() {
+        C = "";
     }
 }
 ```
