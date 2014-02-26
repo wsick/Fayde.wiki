@@ -137,4 +137,25 @@ GoToStates(gotoFunc: (state: string) => boolean) {
 }
 ```
 
+When creating a control with visual states, it is recommended that metadata is added so other developers can query the defined contract (and for future support for a designer).  Here is the definition for TreeViewItem.
+```
+export class TreeViewItem extends HeaderedItemsControl {
+    //...
+}
+TemplateVisualStates(TreeViewItem,
+    { GroupName: "CommonStates", Name: "Normal" },
+    { GroupName: "CommonStates", Name: "MouseOver" },
+    { GroupName: "CommonStates", Name: "Pressed" },
+    { GroupName: "CommonStates", Name: "Disabled" },
+    { GroupName: "FocusStates", Name: "Unfocused" },
+    { GroupName: "FocusStates", Name: "Focused" },
+    { GroupName: "ExpansionStates", Name: "Collapsed" },
+    { GroupName: "ExpansionStates", Name: "Expanded" },
+    { GroupName: "HasItemsStates", Name: "HasItems" },
+    { GroupName: "HasItemsStates", Name: "NoItems" },
+    { GroupName: "SelectionStates", Name: "Unselected" },
+    { GroupName: "SelectionStates", Name: "Selected" },
+    { GroupName: "SelectionStates", Name: "SelectedInactive" });
+```
+
 ## Template Parts
