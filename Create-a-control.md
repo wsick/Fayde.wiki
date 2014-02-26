@@ -1,7 +1,7 @@
 This guide should help developers understand the role and inner workings of controls.  Complain to us if it doesn't!
 
 ## Purpose
-Why would a developer build a control?  In other frameworks, the concept of controls has been used a way to reuse code or change the look and feel of an existing control.  This is highly discourage as this can be accomplished other ways.  To better fit a UX plan, use styles and templates to theme the control.  Also, a control should not have business logic.  This is better accomplished using the MVVM pattern.
+Why would a developer build a control?  In other frameworks, the concept of controls has been used as a way to reuse code or change the look and feel of an existing control.  This is highly discouraged as there are better alternatives.  To better fit a UX plan, use styles and templates to theme the control.  Also, a control should not have business logic.  This is better accomplished using the MVVM pattern.
 
 ## Control Responsibilities
 * Templating
