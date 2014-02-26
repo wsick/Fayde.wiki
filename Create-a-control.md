@@ -125,5 +125,17 @@ GoToStateCommon(gotoFunc: (state: string) => boolean): boolean {
     return gotoFunc("Normal");
 }
 ```
+If a new visual state group is added, a new 'GoToState' will be needed.  Here is an example of a TreeViewItem adding Expanded/Collapsed states.
+```
+GoToStates(gotoFunc: (state: string) => boolean): boolean {
+	super.GoToStates(gotoFunc);
+	this.GoToStateExpansion(gotoFunc);
+}
+GoToStateExpansion(gotoFunc: (state: string) => boolean): boolean {
+	if (this.IsExpanded)
+		return gotoFunc("Expanded");
+	return gotoFunc("Collapsed");
+}
+```
 
 ## Template Parts
