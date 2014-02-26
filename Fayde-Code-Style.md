@@ -1,8 +1,9 @@
 The following document is a list of conventions that will help improve the quality of any Fayde codebase.  All of these conventions are intended to improve performance and readability, reduce errors, while increasing the terseness of the code.
 
-* Equality comparison
-* Code style
-* Interface-based design
+* [Equality comparison](#wiki-equality-comparison)
+* [Code style](#wiki-code-style)
+* [Use "static" sparingly](#wiki-use-static-sparingly)
+* [Interface-based design](#wiki-interface-based-design)
 
 ## Equality comparison
 Javascript has 2 different sets of equality operators double-equals(==,!=) and triple-equals(===,!==).  It is recommended that you use triple-equals unless there is a very intentional reason.  Using double-equals can introduce unintended behavior.  While the following example may not hurt the code itself, it could have rippling unintended effects.
