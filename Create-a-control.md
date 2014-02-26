@@ -58,4 +58,72 @@ module ControlsLibrary {
 ```
 
 ## Visual States
+Reacting to data changes or user input is accomplished through the visual state manager.  A control is usually composed of visual state groups each of which contain visual states.  A visual state is composed of storyboards which define how the view should transmute when that visual state is active.  (Only 1 visual state is active in a visual state group)  The following illustrates how a Button's visual state is declared in its theme.
+```
+...
+<ControlTemplate TargetType="Button">
+	<Grid>
+		<VisualStateManager.VisualStateGroups>
+			<VisualStateGroup x:Name="CommonStates">
+				<VisualState x:Name="Normal"/>
+				<VisualState x:Name="MouseOver">
+					<Storyboard>
+						<DoubleAnimation Storyboard.TargetProperty="(UIElement.Opacity)" Storyboard.TargetName="MouseOverBorder" To="1" Duration="0" />
+					</Storyboard>
+				</VisualState>
+				<VisualState x:Name="Pressed">
+					<Storyboard>
+						<DoubleAnimation Storyboard.TargetProperty="(UIElement.Opacity)" Storyboard.TargetName="PressedBorder" To="1" Duration="0" />
+					</Storyboard>
+				</VisualState>
+				<VisualState x:Name="Disabled">
+					<Storyboard>
+						<DoubleAnimation Storyboard.TargetProperty="Opacity" Storyboard.TargetName="DisabledVisualElement" To="0.7" Duration="0" />
+						<DoubleAnimation Storyboard.TargetProperty="(UIElement.Opacity)" Storyboard.TargetName="contentPresenter" To="0.3" Duration="0" />
+					</Storyboard>
+				</VisualState>
+			</VisualStateGroup>
+			<VisualStateGroup x:Name="FocusStates">
+				<VisualState x:Name="Focused">
+					<Storyboard>
+						<DoubleAnimation Storyboard.TargetProperty="(UIElement.Opacity)" Storyboard.TargetName="FocusRectangle" To="1" Duration="0" />
+						<DoubleAnimation Storyboard.TargetProperty="(UIElement.Opacity)" Storyboard.TargetName="FocusInnerRectangle" To="1" Duration="0" />
+					</Storyboard>
+				</VisualState>
+				<VisualState x:Name="Unfocused"/>
+			</VisualStateGroup>
+		</VisualStateManager.VisualStateGroups>
+		<Border x:Name="Background" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Background="{TemplateBinding Background}" CornerRadius="3"/>
+		<Rectangle x:Name="DisabledVisualElement" Fill="{StaticResource ControlsDisabledBrush}" IsHitTestVisible="false" Opacity="0" RadiusY="3" RadiusX="3"/>
+		<Border x:Name="MouseOverBorder" Background="{StaticResource GrayBrush8}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="3.5" Opacity="0"/>
+		<Border x:Name="PressedBorder" Background="{StaticResource GrayBrush5}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="3.5" Opacity="0"/>
+		<Rectangle x:Name="FocusRectangle" Stroke="{StaticResource TextBoxMouseOverInnerBorderBrush}" RadiusY="4" RadiusX="4" Margin="-1" Opacity="0" />
+		<Rectangle x:Name="FocusInnerRectangle" StrokeThickness="{TemplateBinding BorderThickness}" Stroke="{StaticResource TextBoxMouseOverBorderBrush}" RadiusX="3" RadiusY="3" Opacity="0" />
+		<ContentPresenter x:Name="contentPresenter" ContentTemplate="{TemplateBinding ContentTemplate}" Content="{TemplateBinding Content}" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" Margin="{TemplateBinding Padding}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
+	</Grid>
+</ControlTemplate>
+...
+```
+Visual states must be activated manually within the owning control.  There is a feature within Fayde that makes this process easier than Silverlight.  Here are the pertinent declarations within Control:
+```
+UpdateVisualState(useTransitions?: boolean): void;
+GoToStates(gotoFunc: (state: string) => boolean): void;
+GoToStateCommon(gotoFunc: (state: string) => boolean): boolean;
+GoToStateFocus(gotoFunc: (state: string) => boolean): boolean;
+GoToStateSelection(gotoFunc: (state: string) => boolean): boolean;
+```
+To update the view, call `this.UpdateVisualState();`.
+By default, `Control.GoToStateCommon` will activate Normal, MouseOver, or Disabled depending the control's state.  These can be overriden like the Button's code:
+```
+GoToStateCommon(gotoFunc: (state: string) => boolean): boolean {
+    if (!this.IsEnabled)
+        return gotoFunc("Disabled");
+    if (this.IsPressed)
+        return gotoFunc("Pressed");
+    if (this.IsMouseOver)
+        return gotoFunc("MouseOver");
+    return gotoFunc("Normal");
+}
+```
+
 ## Template Parts
