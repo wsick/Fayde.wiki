@@ -15,8 +15,9 @@ Good
 ## Code style
 When declaring classes, interfaces, functions, and enums; always put the opening '{' on the same line as the function call.  This is a general javascript style that Visual Studio enforces when it autoformats code.
 Typescript: Always tag input parameters and function output with a type.
+
+### Bad
 ```
-Bad
 class Test
 {
     DoSomething(a, b)
@@ -24,11 +25,92 @@ class Test
         return b + (a + 2);
     }
 }
-
-Good
+```
+### Good
+```
 class Test {
     DoSomething(a: number, b: string): string {
         return b + (a + 2);
+    }
+}
+```
+
+## Use "static" sparingly
+Typescript gives you the ability to declare static methods in a similar manner to C#.  There are times when using this methodology is valuable; however, using static for utility is discouraged.  It may feel comfortable coming from C#, but using these will pollute your code and expose functionality to the consuming developer that may not be intended.  The following example illustrates a comparison utility since javascript numbers don't have perfect precision.  Note that in the "Bad" example the variables that mimic constants in C# are mutable during runtime.
+
+### Bad
+```
+module Foo {
+    class DoubleUtil {
+        private static Epsilon: number = 1.192093E-07;
+        private static ScalarAdjustment: number = 10;
+        static AreClose(value1: number, value2: number): boolean {
+            if (value1 === value2)
+                return true;
+            var softdiff = (Math.abs(value1) + Math.abs(value2) + ScalarAdjustment) * Epsilon;
+            var diff = value1 - value2;
+            return -softdiff < diff && diff > softdiff;
+        }
+    }
+    class Bar {
+         DoSomething(a: number, b: number): void {
+             if (DoubleUtil.AreClose(a, b)) {
+                 //...
+             } else {
+                 //...
+             }
+         }
+    }
+}
+```
+### Good #1
+```
+module Foo {
+    class Bar {
+         DoSomething(a: number, b: number): void {
+             if (areNumbersClose(a, b)) {
+                 //...
+             } else {
+                 //...
+             }
+         }
+    }
+
+    var epsilon = 1.192093E-07;
+    var adjustment = 10;
+    function areNumbersClose(value1: number, value2: number): boolean {
+        if (value1 === value2)
+            return true;
+        var softdiff = (Math.abs(value1) + Math.abs(value2) + adjustment) * epsilon;
+        var diff = value1 - value2;
+        return -softdiff < diff && diff > softdiff;
+    }
+}
+```
+### Good #2
+```
+module Utils {
+    var epsilon = 1.192093E-07;
+    var adjustment = 10;
+    export function AreNumbersClose(value1: number, value2: number): boolean {
+        if (value1 === value2)
+            return true;
+        var softdiff = (Math.abs(value1) + Math.abs(value2) + adjustment) * epsilon;
+        var diff = value1 - value2;
+        return -softdiff < diff && diff > softdiff;
+    }
+}
+```
+```
+module Foo {
+    class Bar {
+         DoSomething(a: number, b: number): void {
+             if (Utils.AreNumbersClose(a, b)) {
+                 //...
+             } else {
+                 //...
+             }
+         }
     }
 }
 ```
