@@ -2,23 +2,23 @@ This guide should help developers understand the role and inner workings of cont
 
 Control Responsibilities
 * Templating
-+ Template
-** Background
-** Foreground
-** BorderBrush
-** BorderThickness
-** FontSize
-** FontFamily
-** FontStretch
-** FontStyle
-** FontWeight
+ * Template
+ * Background
+ * Foreground
+ * BorderBrush
+ * BorderThickness
+ * FontSize
+ * FontFamily
+ * FontStretch
+ * FontStyle
+ * FontWeight
 * Content Alignment
-** Horizontal Alignment
-** Vertical Alignment
-** Padding
+ * Horizontal Alignment
+ * Vertical Alignment
+ * Padding
 * Extended User Interaction
-** IsFocused
-** IsEnabled
-** IsTabStop
-** TabIndex
-** TabNavigation
+ * IsFocused
+ * IsEnabled
+ * IsTabStop
+ * TabIndex
+ * TabNavigation
