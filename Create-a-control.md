@@ -1,7 +1,7 @@
 This guide should help developers understand the role and inner workings of controls.  Complain to us if it doesn't!
 
 ## Purpose
-Why would a developer build a control?  In other frameworks, the concept of controls has been used as a way to reuse code or change the look and feel of an existing control.  This is highly discouraged as there are better alternatives.  To better fit a UX plan, use styles and templates to theme the control.  Also, a control should not have business logic.  This is better accomplished using the MVVM pattern.
+Why would a developer build a control?  A control is built to extend the functionality of XAML.  This is done through a composition of Fayde elements, panels, and/or other controls. Controls should be agnostic to business problems and target shortfalls of the existing view functionality.  In other frameworks, the concept of controls has been used as a way to reuse code or change the look and feel of an existing control.  This is highly discouraged as there are better alternatives.  To better fit a UX plan, use styles and templates to theme the control.
 
 ## Control Responsibilities
 * Templating
