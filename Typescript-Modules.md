@@ -3,8 +3,8 @@ This guide helps a developer understand how to structure their libraries and app
 ### Typescript Modules
 Typescript supports 2 module patterns: CommonJS and AMD.  When compiling many files into 1, Typescript enforces the CommonJS pattern because AMD relies on 1 definition per file.  Fayde control libraries compile as  one file enforcing CommonJS.  When working in a Fayde application, Fayde serves up each file individually utilizing the AMD pattern.  Why is this important?  The method of including dependencies varies depending on the pattern used.  The method of exposing classes is also different.
 
-### Controls Library
-In a controls library, the exposed control is exposed through a module that reflects the name of the library.  Note that the class is exported from the module.  To consume a dependency, a reference is usually declared at the top of the file.
+### Library
+In a library, the exposed classes are exposed through a module that reflects the name of the library.  Note that the class is exported from the module.  To consume another dependency, a reference is usually declared at the top of the file.
 ##### BaseControl.ts
 ```
 module Project.Controls {
