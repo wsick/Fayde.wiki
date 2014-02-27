@@ -1,7 +1,8 @@
 Welcome to the Fayde wiki!
 
-### Quality
+### Design/Quality
 * [Fayde Code Style](Fayde-Code-Style)
+* [Typescript-Coding](Typescript Coding)
 
 ### How to
 * [Create a view model](createviewmodel)
