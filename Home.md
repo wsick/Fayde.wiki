@@ -2,7 +2,7 @@ Welcome to the Fayde wiki!
 
 ### Design/Quality
 * [Fayde Code Style](Fayde-Code-Style)
-* [Typescript Modules](Typescript-Modules)
+* [Typescript Modules](Structure)
 
 ### How to
 * [Create a view model](createviewmodel)
