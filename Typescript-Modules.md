@@ -43,3 +43,23 @@ export = MainViewModel;
 ```
 
 ## XAML Consumption
+A developer consumes an object from a library different from one contained within the application project.  
+The syntax for declaring a namespace in XAML for a library is `xmlns:<prefix>="lib:<LibraryName>"`.  When declaring namespace for application objects, a developer declares a prefix per folder: `xmlns:<prefix>="<containing folder>"`.  The example illustrates both.
+#### Library consumption
+```
+<Application
+    xmlns="http://schemas.wsick.com/fayde"
+    xmlns:x="http://schemas.wsick.com/fayde/x"
+    xmlns:controls="lib:Fayde.Controls"
+    xmlns:vms="ViewModels"
+    ThemeName="Default">
+    <Grid>
+        <Grid.DataContext>
+            <vms:MainViewModel />
+        </Grid.DataContext>
+        <controls:TabControl>
+            ...
+        </controls:TabControl>
+    </Grid>
+</Application>
+```
