@@ -4,6 +4,10 @@ Welcome to the Fayde wiki!
 * [Fayde Code Style](Fayde-Code-Style)
 * [Structure](Structure)
 
+
+### Reference
+* [Fayde.json](Fayde.json)
+
 ### How to
 * [Create a view model](createviewmodel)
 * [Handling user interaction through the view model](handleuserinteraction)
