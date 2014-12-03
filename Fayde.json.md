@@ -39,12 +39,42 @@ This area is used to configure the loading of libraries.  The object is a key-va
 
 #### Specification
 
-`path: string` - This is the app relative path to the library.  Fayde uses [requirejs](http://requirejs.org/) to asynchronously load libraries.  NOTE: Typically, the `.js` file extension is not specified.
+`path: string` - This is the app-relative path to the library.  Fayde uses [requirejs](http://requirejs.org/) to asynchronously load libraries.  NOTE: Typically, the `.js` file extension is not specified.
 
 `exports: string` - If the library does not conform to AMD spec, this is a way to export the root module.
 
-`deps: string[]` - This is a way of specifying dependencies for this library to properly load.
+`deps: string[]` - This is a way of specifying dependencies load before this library is loaded.
 
-## `themes`
+## themes
+This area is used to configure loading of library themes in much the same way libraries are configured.  A template path can be specified to modify how a theme is loaded or a theme can be turned off.  There are reserved phrases that can be used in the template path to automate theme loading.
 
-## `debug`
+- `<libname>` - The library name is mainly used for the default template path, but can be used to make for consistent configuration files.
+- `<themename>` - The theme name is applied on an Application.
+
+#### Turn off a theme
+```
+    "themes": {
+        "Fayde.Controls": "none"
+    }
+```
+
+#### Use default theme path
+Default - `lib/<libname>/themes/<themename>.Theme.xml`
+```
+    "themes": {
+        "Fayde.Controls": {}
+    }
+```
+
+#### Change theme path
+```
+    "themes": {
+        "Fayde.Controls": {
+            "path": "lib/<libname>/themes/<themename>.Theme.xml"
+        }
+    }
+```
+
+## debug
+
+`warnMissingThemes` - Will `console.warn` when a theme fails to load.
