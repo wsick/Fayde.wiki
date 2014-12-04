@@ -54,7 +54,7 @@ module ControlsLibrary {
     export class Widget extends Control {
         constructor() {
             super();
-            this.DefaultStyleKey = (<any>this).constructor;
+            this.DefaultStyleKey = Widget;
         }
         //code...
     }
