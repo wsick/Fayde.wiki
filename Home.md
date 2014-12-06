@@ -14,6 +14,6 @@ Welcome to the Fayde wiki!
 * [Create a dependency property](createdp)
 * [Create a control](Create-a-control)
 
-### Breaking Changes
+### Release Notes
 * [Release Notes (0.14)](Breaking Changes---0.14.x)
 * [Breaking Changes (0.9.8)](Breaking-Changes---0.9.8)
