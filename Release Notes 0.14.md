@@ -2,7 +2,7 @@ The core runtime API has moved into [nullstone](https://github.com/bsick7/nullst
 
 ### Type Management
 
-* Created better system for managing libraries and types.  See [ITypeManager](https://github.com/BSick7/nullstone/blob/master/dist/nullstone.d.ts#L215-L224).
+* Created better system for managing libraries and types.  See [ITypeManager](https://github.com/BSick7/nullstone/blob/0.2.6/dist/nullstone.d.ts).
 
 * `Fayde.RegisterTypeInterfaces` --> `nullstone.addTypeInterfaces`
 
