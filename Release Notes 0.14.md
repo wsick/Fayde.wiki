@@ -6,7 +6,10 @@ The core runtime API has moved into [nullstone](https://github.com/bsick7/nullst
 
 * `Fayde.RegisterTypeInterfaces` --> `nullstone.addTypeInterfaces`
 
-* Library namespace declaration (XAML) has changed. Instead of `xmlns:controls="lib:Fayde.Controls"`, use `xmlns:controls="lib://Fayde.Controls"`.
+* There are 3 ways to declare a XAML namespaceNamespaces.
+    * Directory - `xmlns:controls="Controls"`
+    * Basic - `xmlns:controls="lib://Fayde.Controls"`
+    * Full - `xmlns:controls="http://schemas.wsick.com/fayde/controls"`
 
 ### Event
 
