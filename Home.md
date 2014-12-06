@@ -13,6 +13,8 @@ Welcome to the Fayde wiki!
 * [Handling user interaction through the view model](handleuserinteraction)
 * [Create a dependency property](createdp)
 * [Create a control](Create-a-control)
+* [Create a basic library](How-to-Create-a-Basic-Library)
+* [Create a full library](How-to-Create-a-Full-Library)
 
 ### Release Notes
 * [Release Notes (0.14)](Release-Notes-0.14)
