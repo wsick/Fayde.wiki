@@ -7,6 +7,7 @@ Welcome to the Fayde wiki!
 
 ### Reference
 * [Fayde.json](Fayde.json)
+* [Validation](Validation)
 
 ### How to
 * [Create a view model](createviewmodel)
