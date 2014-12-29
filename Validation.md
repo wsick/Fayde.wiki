@@ -13,6 +13,14 @@ module Fayde.Data {
 
 ### Usage
 
-To use, bind a control property to a property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` to `true`. Example: `{Binding SomeProperty, ValidatesOnDataErrors=true}`
+To use, bind a control property to a property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` to `true`. Example: `{Binding SomeProperty, ValidatesOnDataErrors=true}`.
+
+### Notes
+
+`ValidatesOnExceptions` and `ValidatesOnDataErrors` can be used at the same time; however, exceptions will silence data error reporting.
+
+All errors for a particular `Control` is maintained through an attached property `Validation.Errors`.  This provides a source of error reporting.  
+
+`FrameworkElement.BindingValidationError` event is raised each time a validation error is added or removed.  This can be used to customize error reporting different from `Validation.Errors`.
 
 ## INotifyDataErrorInfo
