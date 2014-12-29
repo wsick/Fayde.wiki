@@ -13,7 +13,10 @@ module Fayde.Data {
 
 ### Usage
 
-To use, bind a control property to a property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` to `true`. Example: `{Binding SomeProperty, ValidatesOnDataErrors=true}`.
+To use, bind a control property to a property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` to `true`.  In the following example, our data context is set to an instance of `TestObject`.
+
+See ()[] for example entity.
+`{Binding Name, ValidatesOnDataErrors=true}`.
 
 ### Notes
 
