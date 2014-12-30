@@ -78,3 +78,4 @@ Default - `lib/<libname>/themes/<themename>.Theme.xml`
 ## debug
 
 `warnMissingThemes` - Will `console.warn` when a theme fails to load.
+`warnBrokenPath` - Will `console.warn` when a Binding.Path fails to resolve.
