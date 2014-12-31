@@ -9,6 +9,8 @@ module Fayde.Data {
 }
 ```
 
+NOTE: This interface is incompatible with Silverlight.  Fayde uses `GetError` instead of `public string this[string propertyName] { ... }`.
+
 `Error` returns a single error message for the entire object; whereas, `GetError` allows the object to return an error message for a specific property.  Typically, `GetError` is implemented using a `Map`.  Use [```INotifyDataErrorInfo```](#inotifydataerrorinfo) for more extensive error reporting.
 
 ### Usage
