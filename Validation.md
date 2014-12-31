@@ -1,3 +1,8 @@
+There are 3 methods of validation
+- [IDataErrorInfo](#idataerrorinfo)
+- [INotifyDataErrorInfo](#inotifydataerrorinfo)
+- [Exception-based](#exception-based)
+
 ## Notes
 
 `ValidatesOnExceptions` and `ValidatesOnDataErrors` can be used at the same time; however, exceptions will silence data error reporting.
@@ -48,3 +53,5 @@ module Fayde.Data {
 To use, bind a control property to a model property whose owning object implements `INotifyDataErrorInfo`.  By default, `ValidatesOnNotifyDataErrors` in the `Binding` is set to `true`.
 
 See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/notifydataerrorinfo.fap) for an example.
+
+## Exception-based
