@@ -56,7 +56,7 @@ See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Val
 
 ## Exception-based
 
-If a bound property setter throws an `Exception` or `Error`, a control can display the validation error from the exception/error thrown.
+If a bound property setter throws an `Exception` or `Error`, a control can display the validation error from the exception/error thrown.  The `Exception`.`Message` or `Error`.`message` will be used as the validation error message.
 
 ### Usage
 
