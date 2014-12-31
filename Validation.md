@@ -1,3 +1,11 @@
+## Notes
+
+`ValidatesOnExceptions` and `ValidatesOnDataErrors` can be used at the same time; however, exceptions will silence data error reporting.
+
+All errors for a particular `Control` is maintained through an attached property `Validation.Errors`.  This provides a source of error reporting.  
+
+`FrameworkElement.BindingValidationError` event is raised each time a validation error is added or removed.  This can be used to customize error reporting different from `Validation.Errors`.
+
 ## IDataErrorInfo
 
 ```
@@ -15,16 +23,28 @@ NOTE: This interface is incompatible with Silverlight.  Fayde uses `GetError` in
 
 ### Usage
 
-To use, bind a control property to a property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` to `true`.  
+To use, bind a control property to a model property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` in the `Binding` to `true`.  
 
 See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/dataerrorinfo.fap) for an example.
 
-### Notes
-
-`ValidatesOnExceptions` and `ValidatesOnDataErrors` can be used at the same time; however, exceptions will silence data error reporting.
-
-All errors for a particular `Control` is maintained through an attached property `Validation.Errors`.  This provides a source of error reporting.  
-
-`FrameworkElement.BindingValidationError` event is raised each time a validation error is added or removed.  This can be used to customize error reporting different from `Validation.Errors`.
-
 ## INotifyDataErrorInfo
+
+```
+module Fayde.Data {
+    export interface INotifyDataErrorInfo {
+        ErrorsChanged: nullstone.Event<DataErrorsChangedEventArgs>;
+        GetErrors(propertyName: string): nullstone.IEnumerable<any>;
+        HasErrors: boolean;
+    }
+}
+```
+
+`INotifyDataErrorInfo` supports many errors per property as well as asynchronous error validation through the use of `ErrorsChanged` event.
+
+`ErrorsChanged` event should raise any time an error is added or removed from backing error source.  `HasErrors` should return false only if backing error source contains no errors.  `GetErrors` should return all errors associated with `propertyName` from backing error source.  Typically, the backing error source is `Map<string, string[]>`.
+
+### Usage
+
+To use, bind a control property to a model property whose owning object implements `INotifyDataErrorInfo`.  By default, `ValidatesOnNotifyDataErrors` in the `Binding` is set to `true`.
+
+See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/notifydataerrorinfo.fap) for an example.
