@@ -32,7 +32,7 @@ To use, bind a control property to a model property whose owning object implemen
 
 View the testsite demo code:
 - View: [dataerrorinfo.fap](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/dataerrorinfo.fap)
-- Model: [NotifyTestEntity.ts](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/NotifyTestEntity.ts)
+- Model: [TestEntity.ts](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/TestEntity.ts)
 
 ## INotifyDataErrorInfo
 
@@ -55,6 +55,10 @@ module Fayde.Data {
 To use, bind a control property to a model property whose owning object implements `INotifyDataErrorInfo`.  By default, `ValidatesOnNotifyDataErrors` in the `Binding` is set to `true`.
 
 See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/notifydataerrorinfo.fap) for an example.
+
+View the testsite demo code:
+- View: [notifydataerrorinfo.fap](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/notifydataerrorinfo.fap)
+- Model: [NotifyTestEntity.ts](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/NotifyTestEntity.ts)
 
 ## Exception-based
 
