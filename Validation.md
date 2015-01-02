@@ -30,7 +30,9 @@ NOTE: This interface is incompatible with Silverlight.  Fayde uses `GetError` in
 
 To use, bind a control property to a model property whose owning object implements `IDataErrorInfo`.  Then, set `ValidatesOnDataErrors` in the `Binding` to `true`.  
 
-See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/dataerrorinfo.fap) for an example.
+View the testsite demo code:
+View: [https://github.com/BSick7/Fayde/blob/master/testsite/Validation/dataerrorinfo.fap](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/dataerrorinfo.fap)
+Model: [https://github.com/BSick7/Fayde/blob/master/testsite/Validation/NotifyTestEntity.ts](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/NotifyTestEntity.ts)
 
 ## INotifyDataErrorInfo
 
