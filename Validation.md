@@ -70,4 +70,6 @@ NOTE: Since this type of validation is strictly `set`-based, Control adorner wil
 
 To use, bind a control property to a model property which throws an `Exception` or `Error` when validation fails.  Then, set `ValidatesOnExceptions` in the `Binding` to `true`.
 
-See the testsite [demo](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/exceptionfap) for an example.
+View the testsite demo code:
+- View: [exception.fap](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/exception.fap)
+- Model: [ExcTestEntity.ts](https://github.com/BSick7/Fayde/blob/master/testsite/Validation/ExcTestEntity.ts)
