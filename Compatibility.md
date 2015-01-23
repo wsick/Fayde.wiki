@@ -2,6 +2,10 @@ Fayde provides a high level of compatibility with Silverlight.  This document wi
 
 Fayde fully embraces MVVM.  There are a plethora of features supporting MVVM in a more elegant manner than Silverlight.  Keep this in mind when understanding the adaptations.
 
+The following is a list of sections for this document:
+
+- [UserControl](#UserControl)
+
 ## UserControl
 
 `UserControl` is not supported.  We believe `UserControl` to be an anti-pattern.
