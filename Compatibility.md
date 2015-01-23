@@ -4,7 +4,7 @@ Fayde fully embraces MVVM.  There are a plethora of features supporting MVVM in 
 
 The following is a list of sections for this document:
 
-- [UserControl](#UserControl)
+- [UserControl](#usercontrol)
 
 ## UserControl
 
