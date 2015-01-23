@@ -27,4 +27,4 @@ If your UserControl is domain-specific to provide view reusability, we have prov
 ```
 
 
-If your `UserControl` has code-behind to automate the UI, consider building a `Control`.  You will get elegant management that should **rarely** be domain-specific.
+If your `UserControl` has code-behind to automate the UI, consider building a `Control`.  You will get elegant management that should **rarely** be domain-specific.  Learn [how to build a control](Create-a-control).
