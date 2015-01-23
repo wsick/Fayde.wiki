@@ -44,7 +44,7 @@ If your `UserControl` has code-behind to automate the UI, consider building a `C
 
 ## Themes
 
-When building control libraries in Silverlight, a `themes\generic.xaml` file is required.  To override existing, developers include a ResourceDictionary (or many) that overrides the implicit styles.  While this mechanism exists, this is not the recommended approach.
+When building control libraries in Silverlight, a `themes/generic.xaml` file is required.  To override existing, developers include a ResourceDictionary (or many) that overrides the implicit styles.  `themes/generic.xaml` does not exist in Fayde.  Global Resource Dictionaries are supported, but this is not the recommended approach.
 
 #### Workaround
 
