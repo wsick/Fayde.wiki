@@ -50,7 +50,7 @@ The syntax for declaring a namespace in XAML for a library is `xmlns:<prefix>="l
 <Application
     xmlns="http://schemas.wsick.com/fayde"
     xmlns:x="http://schemas.wsick.com/fayde/x"
-    xmlns:controls="lib:Fayde.Controls"
+    xmlns:controls="lib://fayde.controls"
     xmlns:vms="ViewModels"
     ThemeName="Default">
     <Grid>
