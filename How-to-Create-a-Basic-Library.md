@@ -27,3 +27,37 @@ module ControlsLibrary {
     }
 }
 ```
+
+### Preparing
+
+The yeoman generator will prepare all dependencies; however, you will need to ensure these dependencies are set up if you are setting up an existing project from source control.
+
+```
+# Download dependencies and set up packages in test and testsite project
+$ grunt lib:reset
+```
+
+### Testing
+
+```
+# Launch test site (for visual tests)
+$ grunt testsite
+
+# Launch unit tests
+$ grunt test
+```
+
+### Distributing
+
+Fayde utilizes bower for a package manager. bower uses [semver](http://semver.org/) to properly manage package versions.
+
+```
+# Increment build number and build distributable files.
+$ grunt dist:upbuild
+
+# Increment minor and build distributable files.
+$ grunt dist:upminor
+
+# Increment major and build distributable files.
+$ grunt dist:upmajor
+```
