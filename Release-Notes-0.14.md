@@ -10,8 +10,8 @@ The core runtime API has moved into [nullstone](https://github.com/bsick7/nullst
     * Directory - `xmlns:controls="Controls"`
         * Uses the directory to resolve using the tag name.
         * <controls:Sketch> resolves to Controls/Sketch.js
-    * Basic - `xmlns:controls="lib://Fayde.Controls"`
-        * Resolves the Fayde.Controls library using [fayde.json](https://github.com/BSick7/fayde/wiki/Fayde.json).
+    * Basic - `xmlns:controls="lib://fayde.controls"`
+        * Resolves the fayde.controls library using [fayde.json](https://github.com/BSick7/fayde/wiki/Fayde.json).
     * Full - `xmlns:controls="http://schemas.wsick.com/fayde/controls"`
         * Resolves in same way as Basic except the library has manually registered exposed types.
         * See [Full Library](how-to-create-a-full-library) on how to create a Full library.
