@@ -34,7 +34,7 @@ Library: ControlsLibrary, Control: Widget
 <ResourceDictionary
     xmlns="http://schemas.wsick.com/fayde"
     xmlns:x="http://schemas.wsick.com/fayde/x"
-    xmlns:controls="lib:ControlsLibrary">
+    xmlns:controls="lib://ControlsLibrary">
     <Style TargetType="controls:Widget">
         <Setter Property="Template">
             <Setter.Value>
