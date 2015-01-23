@@ -7,6 +7,7 @@ The following is a list of sections for this document:
 - [Namespace Declaration](#namespace-declaration)
 - [UserControl](#usercontrol)
 - [Themes](#themes)
+- [ChildWindow](#childwindow)
 
 ## Namespace Declaration
 
@@ -49,3 +50,11 @@ When building control libraries in Silverlight, a `themes/generic.xaml` file is 
 #### Workaround
 
 Fayde `Application` contains a property `ThemeName`.  Changing `ThemeName` will cause every library to asynchronously resolve its Theme using [fayde.json](Fayde.json).  Controls declared in "Library A" will not resolve implicit styles contained within the theme for "Library B".  If a control library does not contain a particular theme, [fayde.json](Fayde.json) provides tight control to change the [theme path](Fayde.json#change-theme-path).
+
+## ChildWindow
+
+`ChildWindow` follows the same anti-pattern as `UserControl`.
+
+#### Workaround
+
+**NOT IMPLEMENTED YET.**
