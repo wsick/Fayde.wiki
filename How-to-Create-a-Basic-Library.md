@@ -61,3 +61,11 @@ $ grunt dist:upminor
 # Increment major and build distributable files.
 $ grunt dist:upmajor
 ```
+
+After the build finishes, we recommend pushing a git tag that matches the library version number.
+
+```
+# Replace <...> with proper version parts
+$ git tag -l '<major>.<minor>.<build>'
+$ git push --tags
+```
