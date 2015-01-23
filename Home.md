@@ -11,6 +11,7 @@ Welcome to the Fayde wiki!
 
 ### Silverlight Migration
 * [Compatibility](Compatibility)
+* [Fayde-specific Features](Fayde-specific-features)
 
 ### How to
 * [Create a view model](createviewmodel)
