@@ -4,7 +4,17 @@ Fayde fully embraces MVVM.  There are a plethora of features supporting MVVM in 
 
 The following is a list of sections for this document:
 
+- [Namespace Declaration)(#namespace-declaration)
 - [UserControl](#usercontrol)
+- [Themes](#themes)
+
+## Namespace Declaration
+
+Namespaces are not declared the same way in Fayde.  Due to the asynchronous nature of dependency loading, a slight adaptation is necessary to provide a fast experience.
+
+### Workaround
+
+As shown in [Release Notes 0.14](Release-Notes-0.14), namespaces have 3 classes of declaration: Directory, Basic, and Full.
 
 ## UserControl
 
@@ -30,5 +40,12 @@ If your UserControl is domain-specific to provide view reusability, we have prov
 </Grid>
 ```
 
-
 If your `UserControl` has code-behind to automate the UI, consider building a `Control`.  You will get elegant management that should **rarely** be domain-specific.  Learn [how to build a control](Create-a-control).
+
+## Themes
+
+When building control libraries in Silverlight, a `themes\generic.xaml` file is required.  To override existing, developers include a ResourceDictionary (or many) that overrides the implicit styles.  While this mechanism partially exists, this is not the recommended approach.
+
+### Workaround
+
+Fayde `Application`s contain a property `ThemeName` that spans across 
