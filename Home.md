@@ -10,7 +10,7 @@ Welcome to the Fayde wiki!
 * [Validation](Validation)
 
 ### Silverlight Migration
-* [Incompabilities](Incompabilities)
+* [Compatibility](Compatibility)
 
 ### How to
 * [Create a view model](createviewmodel)
