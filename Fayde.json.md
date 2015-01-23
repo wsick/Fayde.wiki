@@ -20,7 +20,7 @@ This area is used to configure the loading of libraries.  The object is a key-va
 #### Example usage
 ```
 <Application
-    xmlns:controls="lib://Fayde.Controls">
+    xmlns:controls="lib://fayde.controls">
     <controls:TabControl>
     </controls:TabControl>
 </Application>
@@ -29,8 +29,8 @@ This area is used to configure the loading of libraries.  The object is a key-va
 #### Example library definition
 ```
     "libs": {
-        "Fayde.Controls": {
-            "path": "lib/Fayde.Controls/Fayde.Controls",
+        "fayde.controls": {
+            "path": "lib/fayde.controls/dist/fayde.controls",
             "exports": "Fayde.Controls",
             "deps": [],
         }
@@ -54,7 +54,7 @@ This area is used to configure loading of library themes in much the same way li
 #### Turn off a theme
 ```
     "themes": {
-        "Fayde.Controls": "none"
+        "fayde.controls": "none"
     }
 ```
 
@@ -62,14 +62,14 @@ This area is used to configure loading of library themes in much the same way li
 Default - `lib/<libname>/themes/<themename>.Theme.xml`
 ```
     "themes": {
-        "Fayde.Controls": {}
+        "fayde.controls": {}
     }
 ```
 
 #### Change theme path
 ```
     "themes": {
-        "Fayde.Controls": {
+        "fayde.controls": {
             "path": "lib/<libname>/themes/<themename>.Theme.xml"
         }
     }
