@@ -9,6 +9,9 @@ Welcome to the Fayde wiki!
 * [Fayde.json](Fayde.json)
 * [Validation](Validation)
 
+### Silverlight Migration
+* [Incompabilities](Incompabilities)
+
 ### How to
 * [Create a view model](createviewmodel)
 * [Handling user interaction through the view model](handleuserinteraction)
