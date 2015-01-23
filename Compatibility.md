@@ -44,8 +44,8 @@ If your `UserControl` has code-behind to automate the UI, consider building a `C
 
 ## Themes
 
-When building control libraries in Silverlight, a `themes\generic.xaml` file is required.  To override existing, developers include a ResourceDictionary (or many) that overrides the implicit styles.  While this mechanism partially exists, this is not the recommended approach.
+When building control libraries in Silverlight, a `themes\generic.xaml` file is required.  To override existing, developers include a ResourceDictionary (or many) that overrides the implicit styles.  While this mechanism exists, this is not the recommended approach.
 
 #### Workaround
 
-Fayde `Application`s contain a property `ThemeName` that spans across 
+Fayde `Application`s contain a property `ThemeName`.  Changing `ThemeName` will cause every library to asynchronously resolve its Theme using [fayde.json](Fayde.json).  Controls declared in "Library A" will not resolve implicit styles contained within the theme for "Library B".
