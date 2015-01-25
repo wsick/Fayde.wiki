@@ -12,6 +12,7 @@ A yeoman generator exists to aid the process of creating libraries.  We will wal
 $ npm install -g generator-fayde-library
 
 # Run generator
+# (NOTE: Make sure to run as administrator)
 $ yo fayde-library
 ```
 
