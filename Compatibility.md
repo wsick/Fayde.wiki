@@ -57,4 +57,4 @@ Fayde `Application` contains a property `ThemeName`.  Changing `ThemeName` will 
 
 #### Workaround
 
-Use `OverlayLauncher` and `Dialog`.  See [Dialogs](#Dialogs) for more information.
+Starting with v0.16.20, `OverlayLauncher` and `Dialog` are provided as better ways to show overlay visuals and dialogs.  See [Dialogs](Dialogs) for more information.
