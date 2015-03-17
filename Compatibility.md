@@ -57,4 +57,4 @@ Fayde `Application` contains a property `ThemeName`.  Changing `ThemeName` will 
 
 #### Workaround
 
-**NOT IMPLEMENTED YET.**
+Use `OverlayLauncher` and `Dialog`.  See [Dialogs](#Dialogs) for more information.
