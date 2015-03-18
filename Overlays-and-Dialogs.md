@@ -94,5 +94,8 @@ class MainViewModel extends Fayde.MVVM.ViewModelBase {
 Dialog is a ContentControl contained within an overlay visual.  The default Metro theme provides a very minimal template with a gray border, a surrounding glow effect, a white background, and centered on screen.
 
 #### TestSite Example
+
+In the testsite example, the OK and Cancel buttons have `Dialog.ClickResult` set.  This is a way of automating the closing of dialogs with a `DialogResult`.
+
 - Dialog View - [Overlay/dialog-window.fayde](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/dialog-window.fayde)
 - Dialog View Model - [Overlay/ChooserViewModel.ts](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/ChooserViewModel.ts)
