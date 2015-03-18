@@ -1,4 +1,4 @@
-Overlays and Dialogs were introduced in v0.16.20.  Dialogs work slightly different in Fayde than ChildWindow in Silverlight.  This difference emerged from a technical constraint, but we believe this to be a better pattern for showing overlay visuals and dialogs.  This document begins with [Overlay](#overlay) and finishes with [Dialog](#dialog).
+Overlays and Dialogs were introduced in v0.16.20.  Dialogs work slightly different in Fayde than ChildWindow in Silverlight.  This difference emerged from a technical constraint, but we believe this to be a better pattern for showing overlay visuals and dialogs.  This document begins with [Overlay](#overlay), explains [DialogViewModel](#dialogviewmodel), and finishes with [Dialog](#dialog).
 
 ## Overlay
 
@@ -40,6 +40,54 @@ To take advantage of this automation, data-bind the `DataContext` of the overlay
 #### TestSite example
 - Main View - [Overlay/dialog.fap](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/dialog.fap)
 - Main View Model - [Overlay/MainDialogViewModel.ts](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/MainDialogViewModel.ts)
+
+## DialogViewModel
+```typescript
+module Fayde.MVVM {
+    export class DialogViewModel<TBuilder, TAccept> extends ViewModelBase {
+        IsOpen: boolean;
+        OverlayDataContext: any;
+        RequestOpenCommand: RelayCommand;
+        ClosedCommand: RelayCommand;
+
+        AcceptAction: (data: TAccept) => any;
+        CompleteAction: (pars: IOverlayCompleteParameters) => any;
+        ViewModelBuilder: (builder: TBuilder) => any;
+        CanOpen: (builder: TBuilder) => boolean;
+    }
+}
+```
+
+`DialogViewModel` provides a clean automation for creating a view model a dialog, showing, then responding to `true`, `false`, or `null` dialog result.  All settings are optionally, but typically, this is created in a view model as follows:
+```typescript
+import DialogViewModel = Fayde.MVVM.DialogViewModel;
+class MainViewModel extends Fayde.MVVM.ViewModelBase {
+    constructor () {
+        super();
+        this.Launcher = new DialogViewModel({
+            ViewModelBuilder: (builder) => { 
+                /* 
+                return view model to use in dialog
+                builder is the CommandParameter from bound RequestOpenCommand 
+                */
+            },
+            CanOpen: (builder) => { 
+                /* 
+                return whether dialog can be opened
+                builder is the CommandParameter from bound RequestOpenCommand 
+                */
+            },
+            AcceptAction: (data) => { /* occurs only when DialogResult === true */ },
+            CompleteAction: (pars) => { 
+                /*
+                occurs when dialog is closed
+                pars contains Result and Data (dialog view model)
+                */
+            }
+        });
+    }
+}
+```
 
 ## Dialog
 
