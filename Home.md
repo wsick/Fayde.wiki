@@ -1,5 +1,9 @@
 Welcome to the Fayde wiki!
 
+### Getting Started
+* [Visual Studio](getting-started#visual-studio)
+* [Command Line](getting-started#command-line)
+
 ### Design/Quality
 * [Fayde Code Style](Fayde-Code-Style)
 * [Structure](Structure)
