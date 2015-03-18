@@ -27,7 +27,8 @@ namespace Fayde.Controls.Primitives {
 
 To use, place an `Overlay` in the XAML next to the trigger.  The `Visual` is transposed into a new layer that is displayed when `IsOpen` is `true`.  The `MaskBrush` describes the display of a background element on the new layer.  If the `MaskBrush` is set to any brush other than `{x:Null}` (XAML) or `null` (code), then all mouse/touch events will be captured.  If the background element is clicked, the overlay will be closed.
 
-See testsite example @ [Overlay/basic.fap](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/basic.fap).
+#### TestSite example
+- Main View - [Overlay/basic.fap](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/basic.fap).
 
 The following bindings are set by default for use with MVVM:
  - `VisualViewModel` --> `{Binding Path=OverlayDataContext}`
@@ -36,7 +37,7 @@ The following bindings are set by default for use with MVVM:
 
 To take advantage of this automation, data-bind the `DataContext` of the overlay to a `DialogViewModel`.
 
-See testsite example @
+#### TestSite example
 - Main View - [Overlay/dialog.fap](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/dialog.fap)
 - Main View Model - [Overlay/MainDialogViewModel.ts](https://github.com/wsick/Fayde/blob/master/testsite/Overlay/MainDialogViewModel.ts)
 
