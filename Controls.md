@@ -43,7 +43,7 @@ The following is a list of controls available in Fayde and [Fayde.Controls](http
 
 ### Fayde.Controls
 
-These require `bower install fayde.controls` to use.  These controls are namespaced under `lib://fayde.controls`.
+These require `bower install fayde.controls` to use.  These controls are namespaced under `lib://fayde.controls`.  Fayde.Controls must be included in XAML using 'Basic` namespaces described [Type Management](https://github.com/wsick/Fayde/wiki/Release-Notes-0.14#type-management).
 
 - [ContextMenu](https://github.com/wsick/Fayde.Controls/blob/master/src/ContextMenu.ts)
 - [DatePicker](https://github.com/wsick/Fayde.Controls/blob/master/src/DatePicker.ts)
