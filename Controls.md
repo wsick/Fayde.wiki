@@ -43,6 +43,8 @@ The following is a list of controls available in Fayde and [Fayde.Controls](http
 
 ### Fayde.Controls
 
+These require `bower install fayde.controls` to use.  These controls are namespaced under `lib://fayde.controls`.
+
 - [ContextMenu](https://github.com/wsick/Fayde.Controls/blob/master/src/ContextMenu.ts)
 - [DatePicker](https://github.com/wsick/Fayde.Controls/blob/master/src/DatePicker.ts)
 - [DomainUpDown](https://github.com/wsick/Fayde.Controls/blob/master/src/DomainUpDown.ts)
