@@ -12,6 +12,7 @@ Welcome to the Fayde wiki!
 ### Reference
 * [Fayde.json](Fayde.json)
 * [Validation](Validation)
+* [Controls](Controls)
 * [Overlays and Dialogs](Overlays-and-Dialogs)
 
 ### Silverlight Migration
