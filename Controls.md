@@ -42,3 +42,22 @@ The following is a list of controls available in Fayde and [Fayde.Controls](http
 - [VirtualizingStackPanel](https://github.com/wsick/Fayde/blob/master/src/Controls/VirtualizingStackPanel.ts)
 
 ### Fayde.Controls
+
+- [ContextMenu](https://github.com/wsick/Fayde.Controls/blob/master/src/ContextMenu.ts)
+- [DatePicker](https://github.com/wsick/Fayde.Controls/blob/master/src/DatePicker.ts)
+- [DomainUpDown](https://github.com/wsick/Fayde.Controls/blob/master/src/DomainUpDown.ts)
+- [GridSplitter](https://github.com/wsick/Fayde.Controls/blob/master/src/GridSplitter.ts)
+- [HeaderedItemsControl](https://github.com/wsick/Fayde.Controls/blob/master/src/HeaderedItemsControl.ts)
+- [MenuBase](https://github.com/wsick/Fayde.Controls/blob/master/src/Primitives/MenuBase.ts)
+- [MenuItem](https://github.com/wsick/Fayde.Controls/blob/master/src/MenuItem.ts)
+- [NumericUpDown](https://github.com/wsick/Fayde.Controls/blob/master/src/NumericUpDown.ts)
+- [Separator](https://github.com/wsick/Fayde.Controls/blob/master/src/Separator.ts)
+- [Spinner](https://github.com/wsick/Fayde.Controls/blob/master/src/Spinner.ts)
+- [TabControl](https://github.com/wsick/Fayde.Controls/blob/master/src/TabControl.ts)
+- [TabItem](https://github.com/wsick/Fayde.Controls/blob/master/src/TabItem.ts)
+- [TabPanel](https://github.com/wsick/Fayde.Controls/blob/master/src/TabPanel/TabPanel.ts)
+- [TimePicker](https://github.com/wsick/Fayde.Controls/blob/master/src/TimePicker.ts)
+- [TreeView](https://github.com/wsick/Fayde.Controls/blob/master/src/TreeView.ts)
+- [TreeViewItem](https://github.com/wsick/Fayde.Controls/blob/master/src/TreeViewItem.ts)
+- [UpDownBase](https://github.com/wsick/Fayde.Controls/blob/master/src/UpDownBase.ts)
+- [WrapPanel](https://github.com/wsick/Fayde.Controls/blob/master/src/WrapPanel/WrapPanel.ts)
