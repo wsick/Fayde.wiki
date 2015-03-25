@@ -40,4 +40,5 @@ The following is a list of controls available in Fayde and [Fayde.Controls](http
 - [ToolTip](https://github.com/wsick/Fayde/blob/master/src/Controls/ToolTip.ts)
 - [VirtualizingPanel](https://github.com/wsick/Fayde/blob/master/src/Controls/VirtualizingPanel.ts)
 - [VirtualizingStackPanel](https://github.com/wsick/Fayde/blob/master/src/Controls/VirtualizingStackPanel.ts)
+
 ### Fayde.Controls
