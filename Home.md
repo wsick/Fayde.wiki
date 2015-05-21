@@ -4,6 +4,9 @@ Welcome to the Fayde wiki!
 * [Visual Studio](getting-started#visual-studio)
 * [Command Line](getting-started#command-line)
 
+### Contributing
+* [Bugs](bugs)
+
 ### Design/Quality
 * [Fayde Code Style](Fayde-Code-Style)
 * [Structure](Structure)
