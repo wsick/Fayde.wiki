@@ -24,9 +24,11 @@ xmlns:xyz="lib://fayde.controls/Primitives"
 <xyz:MenuBase></xyz:MenuBase>
 ```
 
-`fayde.controls` library exports `Fayde.Controls`.  Everything located in this module will be exported.
+`fayde.controls` library is configured to export `Fayde.Controls`.  Everything located in this module will be exported.
 ```typescript
-module Fayde.Controls { }
+module Fayde.Controls { 
+//Everything exported from this module will be available in XAML
+}
 ```
 
 Uris can be thought of as replacing `/` with `.`.
