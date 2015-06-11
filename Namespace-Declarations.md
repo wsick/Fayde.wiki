@@ -49,7 +49,9 @@ The default namespace contains 'Array` as well as types from the Fayde library.
 The `x` namespace contains primitive types as well as some other primitives defined in the Fayde library.
 - `String`
 - `Number`
-- `Double` (resolves to `Number`) - used for compatibility with Silverlight
+- `Double`
+  - resolves to `Number`
+  - included for Silverlight compatibility
 - `Date`
 - `RegExp`
 - `Boolean`
