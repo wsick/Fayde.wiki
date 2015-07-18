@@ -42,7 +42,7 @@ This area is used to configure the loading of libraries.  The object is a key-va
 
 `path: string` - This is the app-relative path to the library.  Fayde uses [requirejs](http://requirejs.org/) to asynchronously load libraries.  NOTE: Typically, the `.js` file extension is not specified.
 
-`base: string` - This is the app-relative path to the library's root directory.  This is used for things like [Library Resources](Library-Resources)
+`base: string` - This is the app-relative path to the library's root directory.  This is used for things like [Library Resources](Library-Resources).
 
 `exports: string` - If the library does not conform to AMD spec, this is a way to export the root module.
 
