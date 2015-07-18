@@ -18,6 +18,7 @@ Welcome to the Fayde wiki!
 * [Controls](Controls)
 * [Overlays and Dialogs](Overlays-and-Dialogs)
 * [Namespace Declarations](Namespace-Declarations)
+* [Library Resources](Library-Resources)
 
 ### Silverlight Migration
 * [Compatibility](Compatibility)
