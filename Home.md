@@ -2,6 +2,7 @@ Welcome to the Fayde wiki!
 
 ### Getting Started
 * [Visual Studio](getting-started#visual-studio)
+* [Visual Studio 2015](visual-studio-2015)
 * [Command Line](getting-started#command-line)
 
 ### Contributing
